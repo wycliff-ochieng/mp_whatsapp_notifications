@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="whatsapp_account_view_form_inherit_notifications" model="ir.ui.view">
+        <field name="name">whatsapp.account.view.form.inherit.notifications</field>
+        <field name="model">whatsapp.account</field>
+        <field name="inherit_id" ref="whatsapp.whatsapp_account_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@id='tocontrol']" position="after">
+                <div class="o_horizontal_separator mt-4 mb-3 text-uppercase fw-bolder small">
+                    Business Notification Rules
+                </div>
+                <div class="row mt16 o_settings_container" id="mp_whatsapp_notifications_templates">
+                    <setting>
+                        <field name="notifications_enabled" string="Enable Automated Messages"/>
+                    </setting>
+                    <setting>
+                        <field name="test_number" placeholder="+15551234567" string="Test Number Override"/>
+                    </setting>
+                    <setting>
+                        <field name="overdue_reminder_interval_days"/>
+                    </setting>
+                </div>
+                <div class="o_horizontal_separator mt-4 mb-3 text-uppercase fw-bolder small">Quotations &amp; Sales</div>
+                <div class="row mt16 o_settings_container">
+                    <setting><field name="allow_quotation_messages"/></setting>
+                    <setting><field name="auto_send_quotation"/></setting>
+                    <setting><field name="quotation_template_id"/></setting>
+                    <setting><field name="allow_sale_messages"/></setting>
+                    <setting><field name="auto_send_sale_confirm"/></setting>
+                    <setting><field name="sale_template_id"/></setting>
+                </div>
+                <div class="o_horizontal_separator mt-4 mb-3 text-uppercase fw-bolder small">Invoices &amp; Follow-ups</div>
+                <div class="row mt16 o_settings_container">
+                    <setting><field name="allow_invoice_messages"/></setting>
+                    <setting><field name="auto_send_invoice"/></setting>
+                    <setting><field name="invoice_template_id"/></setting>
+                    <setting><field name="allow_reminder_messages"/></setting>
+                    <setting><field name="auto_send_reminders"/></setting>
+                    <setting><field name="reminder_soon_template_id"/></setting>
+                    <setting><field name="reminder_today_template_id"/></setting>
+                    <setting><field name="reminder_overdue_template_id"/></setting>
+                </div>
+                <div class="o_horizontal_separator mt-4 mb-3 text-uppercase fw-bolder small">Payments &amp; Customer Care</div>
+                <div class="row mt16 o_settings_container">
+                    <setting><field name="allow_payment_messages"/></setting>
+                    <setting><field name="auto_send_payment"/></setting>
+                    <setting><field name="payment_template_id"/></setting>
+                    <setting><field name="allow_partner_messages"/></setting>
+                    <setting><field name="partner_template_id"/></setting>
+                </div>
+                <div class="o_horizontal_separator mt-4 mb-3 text-uppercase fw-bolder small">Workshop</div>
+                <div class="row mt16 o_settings_container">
+                    <setting><field name="allow_workshop_messages"/></setting>
+                    <setting><field name="auto_send_workshop"/></setting>
+                    <setting><field name="workshop_start_template_id"/></setting>
+                    <setting><field name="workshop_end_template_id"/></setting>
+                    <setting><field name="workshop_dispatch_template_id"/></setting>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>
